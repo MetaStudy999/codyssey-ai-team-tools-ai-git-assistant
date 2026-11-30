@@ -4,7 +4,7 @@
 
 ## 결과 요약
 
-기존 Git 작업 트리에 커밋·PR 초안 CLI를 구현했다. 내부 필수 시험 T01~T20이 모두 통과했고, B02 추가 시험 3개와 영향 범위의 회귀 4개가 통과했다. 실제 Git 작업 트리와 HTTP 전송 Mock을 연결한 T20에서 두 초안의 출력과 로컬 HEAD·인덱스·임시 원격 refs 미변경을 확인했다. 실제 AI API 연동, 공개 GitHub 반영, 학습자 모의 평가 및 공식 평가는 대기다.
+기존 Git 작업 트리에 커밋·PR 초안 CLI를 구현했다. 내부 필수 시험 T01~T20이 모두 통과했고, B02 추가 시험 3개와 영향 범위의 회귀 4개가 통과했다. 실제 Git 작업 트리와 HTTP 전송 Mock을 연결한 T20에서 두 초안의 출력과 로컬 HEAD·인덱스·임시 원격 refs 미변경을 확인했다. 소스와 자료는 GitHub `main`에 반영했다. 실제 AI API 연동, 학습자 모의 평가 및 공식 평가는 대기다. [GitHub 반영 커밋 `db30320`](https://github.com/MetaStudy999/codyssey-ai-team-tools-ai-git-assistant/commit/db303206cecaa7d1681bbe4fad913e25756de1a0)
 
 학습 PPTX 100장, 발표 PPTX 20장, 개별 내장 발표자 노트 120개, 학습용 대본 및 5·10·15·30분 발표 대본, 18개 실습, 170문항과 정답·해설을 작성했다. 평가 발표용 노트는 900초이며 15분 대본과 일치한다. A12는 구현자와 분리된 하위 에이전트로 증거와 파일을 검토했다. [시험 보고서](TEST_REPORT.md) · [독립 검토](../ai-team/INDEPENDENT_REVIEW.md)
 
@@ -17,12 +17,12 @@
 | 03 · 7~12 | P03–06 · TEAM03 | Git 상태·diff, REST, 역할별 프롬프트, commit·pr, 포맷터 작성. 로컬/Mock 증거 확보. 실제 인증된 API 요청은 BLOCKED. |
 | 04 · 13~14 | P07 · TEAM04 | 활성 키 마스킹, 안전 모드 패턴·예산, 정제 오류 및 출력 제어문자 차단 구현·시험. |
 | 05 · 15~17 | P08–09 · TEAM05 | 내부 T01~T20 성공. EXP01~06의 요청값 전달 확인. 모델의 실제 효과·사용량·비용은 미관측. |
-| 06 · 18~20 | P10 · TEAM06 | 체크아웃의 기준과 GitHub 최신 커밋을 대조. README·구조·venv 명령 검증. 현재 소스의 공개 커밋·반영은 BLOCKED. |
+| 06 · 18~20 | P10 · TEAM06 | 체크아웃의 기준과 GitHub 최신 커밋을 대조. README·구조·venv 명령 검증. 사용자 요청 후 소스와 자료의 GitHub `main` 반영 및 원격 SHA 검증을 완료. |
 | 07 · 21~23 | P10 · TEAM07 | B01 후보와 이력 확인, 실제 PR은 BLOCKED. B02 선택 규약은 Mock으로 내부 검증. B03 전송 마스킹과 줄 수 비교 완료. |
 | 08 · 24~26 | P11 · TEAM08 | 이론·소스 해설·한영 용어·학습 체크리스트 및 LAB01~18 작성. 로컬 실습 예제 실행. 학습자 직접 수행은 대기. |
 | 09 · 27~29 | P11–12 · TEAM09 | 100장+20장과 120개 내장 노트 확인. 4종 발표 대본·학습 대본·시연·시각 자료 작성. PowerPoint 발표자 보기는 REVIEW. |
 | 10 · 30~32 | P12 · TEAM10 | 공식 항목 18개, 170문항·해설, 모의 평가 3회 양식 구성. 모의 평가 시행·구술 점수는 대기. |
-| 11 · 33~35 | P13 · TEAM11 | 정제 로그와 SHA-256 명세 및 로컬 제출 ZIP 준비. 외부 업로드와 공식 제출은 BLOCKED. |
+| 11 · 33~35 | P13 · TEAM11 | 정제 로그, SHA-256 명세, 제출 ZIP을 GitHub에 반영. 공식 평가 제출은 대기. |
 | 12 · 36~38 | P00–13 · TEAM12 | 기존 14 Phase, 13개 팀, M00/A01~A17, 8개 관문을 유지. 인수인계와 실행 상태를 진행 원장에 기록. |
 | 13 · 39~40 | P13 · TEAM13 | A12 독립 검토와 발견된 슬라이드 색인 6건 수정 확인. 평가 18개 실제 결과와 미션 종료 판정 대기. |
 
@@ -43,14 +43,14 @@ A12는 별도 임시 Git 작업 트리와 새 venv에서 도움말·변경 없�
 | 항목 | 상태·근거 | 완료 조건 |
 |---|---|---|
 | 실제 API·F06 파라미터 효과·EXP01~06 | BLOCKED · 환경변수 키와 실제 호출 승인 부재. | 승인된 프로젝트 키와 호출 한도를 확인하고 같은 합성 변경으로 commit/pr 및 실험을 실행. |
-| 원격 소스와 공식 제출 | BLOCKED · 관리형 환경의 로컬 `.git` 쓰기 제한, 로컬 `gh` 인증 오류, 공개 반영·제출 승인 대기. | 승인된 인증 및 쓰기 가능한 작업환경에서 제출 버전 커밋·푸시와 평가자 열람 확인. |
+| 공식 제출 | 대기 · 소스와 제출 ZIP의 공개 GitHub 반영 완료. | 공식 평가 제출 승인 및 평가자 열람 확인. |
 | B01 실제 PR | BLOCKED · 이전 저장소 후보만 읽기 확인. 승인·실제 API·사람의 PR 작성 및 검토 필요. | 대상 브랜치에서 의미 있는 변경을 시험하고 실제 생성 초안과 최종 PR의 수정 비교 5~10줄 및 링크 보존. |
 | 학습자 실습·모의 평가 및 PPTX 발표자 보기 | BLOCKED/REVIEW · 자료와 구조 확인 완료. 학습자가 직접 실행·구술하거나 PowerPoint 뷰어에서 발표자 노트와 표시 확인 필요. | 3개 모의 평가 결과와 사용자 확인을 기록. |
 | 공식 평가 18개 | BLOCKED · 평가 요청과 평가자 결과 수신 대기. 항목별 실제 판정은 모두 UNKNOWN. | 승인된 제출본으로 공식 평가를 받고 18개 판정 및 피드백을 기록. |
 
 ## 인수 파일
 
-- [로컬 제출 패키지](../submission/B3-2_SUBMISSION.zip) · [제출 점검표](../submission/SUBMISSION_CHECKLIST.md) · [증빙 SHA-256](../evidence/manifest.json)
+- [제출 패키지](../submission/B3-2_SUBMISSION.zip) · [제출 점검표](../submission/SUBMISSION_CHECKLIST.md) · [증빙 SHA-256](../evidence/manifest.json)
 - [학습 PPTX](../presentation/B3-2_LEARNING_100.pptx) · [평가 발표 PPTX](../presentation/B3-2_EVALUATION_20.pptx) · [슬라이드 색인](../presentation/SLIDE_EVALUATION_MATRIX.md)
 - [18개 실습](../learning/LAB_GUIDE.md) · [170문항](../assessment/QUESTION_BANK_170.md) · [정답·해설](../assessment/ANSWERS.md)
 

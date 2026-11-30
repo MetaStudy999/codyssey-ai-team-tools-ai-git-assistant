@@ -1,7 +1,7 @@
 {
   "mission": "B3-2",
   "source_basis": "d3bf5e5",
-  "source_state": "local working tree",
+  "source_state": "published GitHub main",
   "test_scope": "local Git and HTTP Mock",
   "algorithm": "sha256",
   "files": [
@@ -67,8 +67,8 @@
     },
     {
       "path": "docs/FINAL_REPORT.md",
-      "bytes": 7774,
-      "sha256": "69192c9a0383eef50e501975bfcf1b9efe53c25c14ee9c1d6704ddbc3430db44"
+      "bytes": 7846,
+      "sha256": "00eca5a8d9b14d24fcf33a602fb8a90f624b17bcf391a89014f3eefc45e2f1b9"
     },
     {
       "path": "docs/MASTER_PLAN.md",
@@ -77,8 +77,8 @@
     },
     {
       "path": "docs/PROGRESS.md",
-      "bytes": 6589,
-      "sha256": "323c82f3855bfc58ebd66994666973697e69f8623c1575d5604387f476f8cd24"
+      "bytes": 6879,
+      "sha256": "38109eb382d9591d322c975ac6489ac256a165f210fd585f2d7b7e9109d00337"
     },
     {
       "path": "docs/SECURITY.md",
@@ -92,8 +92,8 @@
     },
     {
       "path": "docs/TRACEABILITY.md",
-      "bytes": 10132,
-      "sha256": "5ddf5c0794521b64a22c78ae23d370a0edb829b6c16216639944b60c228ffa54"
+      "bytes": 10332,
+      "sha256": "6ca26ee027ae377601f181fc6164d83da06ba81dd92f04690bedac6f758b152c"
     },
     {
       "path": "docs/master-plan/PART_01_PLANNING.md",
@@ -302,8 +302,8 @@
     },
     {
       "path": "submission/SUBMISSION_CHECKLIST.md",
-      "bytes": 1464,
-      "sha256": "89873257bac4b13512e7bc67ed8ac8eddccda93f7382e153d19bcef6f36e8506"
+      "bytes": 1602,
+      "sha256": "fb144d15a35bb33c4b9d9a78afd15447737d8a0fd5c275e710a0c6e1572daab6"
     },
     {
       "path": "tests/test_assistant.py",
@@ -315,5 +315,6 @@
       "bytes": 3801,
       "sha256": "d78ecca26cbb10bdb105a9a0f18370880aca9b5e6bda6166f1c317ae5cb1cc29"
     }
-  ]
+  ],
+  "published_source_commit": "db303206cecaa7d1681bbe4fad913e25756de1a0"
 }

@@ -10,7 +10,7 @@
 | R03 | commit 명령, 한 줄 제목 및 선택 본문 규칙, 터미널 초안 출력 | T09–T10 |
 | R04 | pr 명령, 한 줄 제목, Why/What/How to Test 각 불릿 1개 이상 | T11–T14 |
 | R05 | commit 50자 권장/72자 최대, PR 80자 최대, 형식 및 구획 검증 | T10,T12–T14 |
-| R06 | GitHub push, README 설치·환경변수·명령·출력 예시·주의사항 | 설치 재현·원격 소스 확인 |
+| R06 | GitHub push, README 설치·환경변수·명령·출력 예시·주의사항 | 설치 재현·원격 소스 확인 완료. [GitHub 반영 커밋 `db30320`](https://github.com/MetaStudy999/codyssey-ai-team-tools-ai-git-assistant/commit/db303206cecaa7d1681bbe4fad913e25756de1a0) |
 | C01 | 안전 모드 마스킹 또는 diff 제한 1개 이상, 민감정보 보호 | T18 |
 | C02 | 초안 출력만, 앱 자동 push/PR 등록 금지, 실행당 1~2회 권장 | T19,T20, 코드 검토 |
 
@@ -109,7 +109,7 @@ PASS는 로컬 내부 시험에 한한다. T15~T17과 T20의 실제 API 부분�
 | G04 | 선택 보너스 3개 각각 증빙·판정 | BLOCKED · B01 미완료, B02/B03 내부 PASS |
 | G05 | 이론·18개 실습·코드 이해·170문항·학습자 직접 설명 | BLOCKED · 교재·문제 작성, 학습자의 직접 수행 대기 |
 | G06 | 학습 100장, 발표 20장, 내장 노트 120개 및 대본 검증 | REVIEW · PPTX·내장 노트 구조 확인, 발표자 보기 확인 대기 |
-| G07 | A12 독립 확인, 재현성, GitHub/README, 제출 승인 준비 | BLOCKED · 공개 반영과 제출 승인 |
+| G07 | A12 독립 확인, 재현성, GitHub/README, 제출 승인 준비 | BLOCKED · 공식 제출 승인·평가자 열람 대기. GitHub 반영 확인. |
 | G08 | 실제 공식 평가 결과 수신 및 기록 | BLOCKED · 공식 평가 요청·판정 대기 |
 
 G01과 G03은 내부 관문이다. 실제 공식 평가의 판정은 18개 행의 상태를 별도로 갱신한다.

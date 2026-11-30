@@ -15,12 +15,12 @@ P00의 읽기 전용 조사와 장별 배정을 인수했다. 1~3장은 인수 �
 | P07 · 13~14 | TEAM04 · A07 (하위 에이전트), A08/M00 (논리 역할) | `git_assistant/security.py`, `.gitignore`, `.env.example`, `docs/SECURITY.md`. 합성 암호·토큰·이메일·PEM 마스킹과 묶음 한도 시험 성공. 키 누락 상태의 `pr -safe-mode` 종료 `1` 확인. | P08의 실제 Git + HTTP Mock 회귀 시험. |
 | P08 · 15~16 | TEAM05 · A08 (하위 에이전트) | `tests/test_assistant.py`. `python3 -m unittest discover -s tests -v` 종료 `0`, 20개 성공. `evidence/logs/p08-unittest.txt`. T20은 실제 로컬 Git과 HTTP 전송 Mock, 원격·인덱스 미변경 확인. | 실제 API 구간은 BLOCKED. |
 | P09 · 17 | TEAM05 · A05/A06/A08 | `docs/EXPERIMENT.md`. 같은 합성 diff에 대해 EXP01~06의 요청 파라미터 매핑을 T15/T16으로 확인. 실모델 출력·시간·비용은 미관측. | 승인·인증 후 실제 조건 비교. |
-| P10 · 18~20 | TEAM06 · A10/A02/A09 (논리 역할) | `README.md`, `requirements.txt`, 설치 및 Help 실행 확인. GitHub MCP의 최신 `main` 커밋이 로컬 기준 `d3bf5e5`와 일치. | 공개 푸시 BLOCKED. 관리형 `.git` 읽기 전용, 로컬 `gh` 인증 오류, 제출 버전 승인 필요. |
+| P10 · 18~20 | TEAM06 · A10/A02/A09 (논리 역할) | `README.md`, `requirements.txt`, 설치 및 Help 실행 확인. GitHub MCP의 최신 `main` 커밋이 로컬 기준 `d3bf5e5`와 일치. | 초기 확인 당시 관리형 `.git` 쓰기 제한 및 로컬 `gh` 인증 오류가 있었다. 사용자 요청 후 별도 확인에서 공개 반영 성공. |
 | P10 · 21 | TEAM07 · A10 (논리 역할) | B01 후보 저장소의 공개 이력과 사용 제한 확인. 실제 초안 생성 및 PR은 BLOCKED. | 승인된 대상 브랜치에서 검토, 인증된 API 생성, 학습자가 PR 작성. |
 | P10 · 22~23 | TEAM07 · A06 (하위 에이전트), A07/M00 (논리 역할) | B02 `--convention-scope` 및 Mock 전후 비교, B02 3개와 회귀 4개 성공. B03 합성 패치 OFF 403줄, ON 200줄, 세 패턴 마스킹. | P13의 독립 검토로 확인. |
 | P11 · 24~27 | TEAM08 A13 및 TEAM09 A14 (하위 에이전트) | `learning/` 교재·18개 실습 및 코드 해설 작성. 학습 PPTX 100장과 노트 100개 구조 확인. 신규 로컬 실습 예제를 실행하고 기존 시험 증거를 재사용. | 학습자가 설명·실습을 직접 수행. |
 | P12 · 28~32 | TEAM09 A15/M00 (논리 역할), TEAM10 A17 (하위 에이전트) | 발표 PPTX 20장·노트 20개 및 네 대본 유형. 15분 대본과 PPTX 노트 일치 및 900초 확인. 170개 문제·정답/해설 일대일 대조, 모의 평가 3개 양식, 18개 항목 색인 및 Q&A 작성. | 학습자 모의 평가 및 PowerPoint 발표자 보기 확인 대기. |
-| P13 · 33~35 | TEAM11 A09/A10 (논리 역할) | `evidence/`의 정제 로그·SHA-256, 최종 보고서, 로컬 제출 ZIP. | 공개 반영·제출 승인 대기. |
+| P13 · 33~35 | TEAM11 A09/A10 (논리 역할) | `evidence/`의 정제 로그·SHA-256, 최종 보고서와 제출 ZIP. | 공식 평가 제출 대기. |
 | P00~P13 · 36~38 | TEAM12 · M00 | 기존 14 Phase·13팀·18개 역할·8개 관문 유지. 작업 트리 변경과 시험·외부 의존성 기록. | 차단 해제 시 영향 항목만 검증. |
 | P13 · 39~40 | TEAM13 A12 (독립 하위 에이전트), A11 (논리 역할) | A12의 새 venv/임시 Git 확인 및 독립 구조 검사. 색인 참조 6건 수정 확인. `ai-team/INDEPENDENT_REVIEW.md`. | 공식 평가 요청·판정 및 미션 종료는 대기. |
 
@@ -28,6 +28,6 @@ P00의 읽기 전용 조사와 장별 배정을 인수했다. 1~3장은 인수 �
 
 P03/P04/P07 및 B02는 개발 전문 하위 에이전트, P08·문제집은 시험·평가 하위 에이전트, P11 교재와 PPTX는 집필·제작 하위 에이전트가 각각 작업했다. A12는 구현·자료 작성에 참여하지 않은 다른 에이전트다. 나머지 배정은 M00이 기존 18개 논리 역할로 수행했다.
 
-변경 파일은 `main.py`, `git_assistant/`, `tests/`, README·환경 예시, `docs/` 결과 문서와 RTM, `learning/`, `presentation/`, `assessment/`, `evidence/`, `ai-team/`, `submission/`에 있다. 13개 부별 기준 문서는 기존 작업 트리에서 읽었다. 실제 작업물을 담은 신규 Git 커밋이나 공개 반영은 대기 중이다.
+변경 파일은 `main.py`, `git_assistant/`, `tests/`, README·환경 예시, `docs/` 결과 문서와 RTM, `learning/`, `presentation/`, `assessment/`, `evidence/`, `ai-team/`, `submission/`에 있다. 13개 부별 기준 문서는 기존 작업 트리에서 읽었다. 사용자 요청에 따라 코드와 산출물 50개를 커밋해 `git push origin main:main`으로 반영했다. `git ls-remote origin refs/heads/main`에서 반영 SHA를 확인했다. [GitHub 반영 커밋 `db30320`](https://github.com/MetaStudy999/codyssey-ai-team-tools-ai-git-assistant/commit/db303206cecaa7d1681bbe4fad913e25756de1a0)
 
 [최종 보고서](FINAL_REPORT.md) · [RTM](TRACEABILITY.md) · [실행 증빙](../evidence/manifest.json) · [제출 점검표](../submission/SUBMISSION_CHECKLIST.md)
