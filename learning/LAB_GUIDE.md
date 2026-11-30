@@ -34,24 +34,30 @@ test -f "$B32_SRC/main.py"
 ## LAB02 가상환경
 
 - **목표** 분리된 Python으로 CLI 도움말을 실행.
-- **준비** LAB01 통과.
+- **준비** LAB01을 마친 Bash 세션. 새 세션이라면 B3-2 소스 저장소 안에서 시작한다.
 - **복사 가능한 명령**
 
   ~~~bash
-  python3 -m venv --without-pip "$B32_LABS/venv"
-  B32_PY="$B32_LABS/venv/bin/python"
-  export B32_PY
-  "$B32_PY" -c 'import sys; print(sys.prefix); assert sys.prefix != sys.base_prefix'
-  "$B32_PY" "$B32_SRC/main.py" --help
-  b32_test() {
-    PYTHONPATH="$B32_SRC/tests:$B32_SRC" "$B32_PY" -m unittest -v "$@"
+  B32_SRC="${B32_SRC:-$(git rev-parse --show-toplevel)}" &&
+  test -f "$B32_SRC/main.py" &&
+  B32_LABS="${B32_LABS:-$(mktemp -d /tmp/b32-labs.XXXXXX)}" &&
+  python3 -m venv --without-pip "$B32_LABS/venv" && {
+    B32_PY="$B32_LABS/venv/bin/python"
+    export B32_SRC B32_LABS B32_PY PYTHONDONTWRITEBYTECODE=1
+
+    b32_test() {
+      PYTHONPATH="$B32_SRC/tests:$B32_SRC" "$B32_PY" -m unittest -v "$@"
+    }
+
+    "$B32_PY" -c 'import sys; print(sys.prefix); assert sys.prefix != sys.base_prefix' &&
+    "$B32_PY" "$B32_SRC/main.py" --help
   }
   ~~~
 
-- **단계별 설명** venv의 Python으로 도움말을 읽고 후속 실습에서 쓸 테스트 함수를 정의한다.
+- **단계별 설명** 공통 준비에서 설정한 경로를 재사용한다. `B32_SRC`가 비어 있으면 Git 저장소 루트를 찾고, `B32_LABS`가 비어 있으면 `/tmp`에 새 실습 디렉터리를 만든다. 가상환경을 만든 뒤 `b32_test` 함수를 정의하고 CLI 도움말을 출력한다.
 - **예상 결과** 가상환경 경로와 `commit`, `pr`가 표시된다.
 - **실제 결과** 직접 기록 □ venv 경로 / 도움말.
-- **오류 해결** 일반 venv에서 ensurepip가 없어 실패하면 여기처럼 `--without-pip`을 사용한다.
+- **오류 해결** `Permission denied: '/venv'`가 나오면 `B32_LABS`가 비어 있던 것이다. 저장소 안에서 위 블록 전체를 다시 실행한다. 일반 venv에서 ensurepip가 없어 실패하면 여기처럼 `--without-pip`을 사용한다.
 - **확인문제** 이 앱의 실행에 pip 설치가 필요 없는 이유를 말한다.
 
 ## LAB03 로컬 복제
