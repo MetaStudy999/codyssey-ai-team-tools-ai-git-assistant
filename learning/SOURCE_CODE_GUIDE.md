@@ -1,6 +1,6 @@
 # B3-2 소스 코드 해설
 
-앱이 실행되는 순서를 따라 책임과 실제 함수를 짚는다. 기준 체크아웃의 HEAD는 `d3bf5e5`이며 아래 링크와 줄 번호는 P11 집필 시점에 그 위에 구현한 작업 트리를 가리킨다. GitHub의 동일 HEAD만 체크아웃하면 이 파일들이 존재하지 않을 수 있다. 추후 제출 커밋에서 줄 번호가 이동하면 함수 이름으로 찾는다.
+앱이 실행되는 순서를 따라 책임과 실제 함수를 짚는다. 아래 링크와 줄 번호는 P13 보완에서 확인한 소스를 가리킨다. 이후 코드가 이동하면 함수 이름으로 찾는다.
 
 ~~~mermaid
 flowchart LR
@@ -34,6 +34,10 @@ flowchart LR
 | [tests/test_assistant.py 315행](../tests/test_assistant.py#L315) | T20이 CLI, 실제 로컬 Git, HTTP 전송 Mock을 잇는다. | 로컬 상태와 로컬 bare 원격의 refs가 그대로 유지된다. |
 | [tests/test_convention.py 47행](../tests/test_convention.py#L47) | 동일 Git 컨텍스트에 대해 팀 옵션 적용 전후를 비교한다. | 제목 접두사와 시스템 메시지 차이가 생긴다. |
 
+`main`은 `collect_changes`가 돌려준 `GitContext`를 `prepare_context`와 `build_messages`에 전달한 뒤 `generate`에 메시지와 옵션을 넘긴다. 이 경계 덕분에 Git 수집의 변경은 T03·T04에서 로컬 저장소로 검증하고, API 전송은 HTTP Mock으로 독립 검증할 수 있다. T20은 경계를 연결한 실행과 Git 상태 보존을 확인한다. [시험 보고](../docs/TEST_REPORT.md)
+
+`_parser`에서 읽은 `-model`, `-temperature`, `-max-tokens`는 `generate`에서 각각 `model`, `temperature`, `max_completion_tokens`로 전송한다. 옵션으로 분리하면 코드 수정 없이 모델 지원 범위와 출력 예산에 맞춰 실행 조건을 기록하고 비교할 수 있다. T15~T17은 요청 필드와 Mock 오류 처리를 확인한다. [실험 기록](../docs/EXPERIMENT.md)
+
 ## 한 번의 호출을 데이터로 추적
 
 `notice.txt`의 상태가 ` M`이고 unstaged diff에 `+새 안내`가 있다고 가정한다. `Change(" M", "notice.txt")`는 안전 모드 경로 검사를 통과하고 다음과 같은 자료가 된다. 아래는 구조를 보여주는 축약 예시다.
@@ -59,9 +63,11 @@ Git 변경을 수집한다
 전송할 Git 문맥을 정제한다
 정해진 역할과 형식으로 프롬프트를 만든다
 API에 초안 요청을 한 번 시도한다
-응답과 출력 형식을 검증한다
-구획이 있는 초안을 출력한다
+응답의 민감정보를 보호한 뒤 형식을 정규화하고 검증한다
+검증에 성공하면 초안을 출력하고, 실패하면 stderr와 종료 코드 1을 반환한다
 ~~~
+
+`format_draft`는 한 번 받아 온 응답의 줄바꿈, 공백, 완전한 바깥 코드 펜스와 불릿 표식을 정리한다. 누락된 구조나 제목 규칙 위반은 `DraftError`로 알린다. 이 방식은 사실을 다시 생성하거나 원문을 임의로 잘라 바꿀 위험을 줄이고, 추가 호출에 드는 비용과 시간을 아낀다. T10·T12~T14는 규칙 경계를, T19는 실패 뒤 추가 요청이 없는 동작을 확인한다. [시험 보고](../docs/TEST_REPORT.md)
 
 ## 디버깅과 수정
 

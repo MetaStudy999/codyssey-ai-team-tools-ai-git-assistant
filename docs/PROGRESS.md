@@ -31,3 +31,16 @@ P03/P04/P07 및 B02는 개발 전문 하위 에이전트, P08·문제집은 시�
 변경 파일은 `main.py`, `git_assistant/`, `tests/`, README·환경 예시, `docs/` 결과 문서와 RTM, `learning/`, `presentation/`, `assessment/`, `evidence/`, `ai-team/`, `submission/`에 있다. 13개 부별 기준 문서는 기존 작업 트리에서 읽었다. 사용자 요청에 따라 코드와 산출물 50개를 커밋해 `git push origin main:main`으로 반영했다. `git ls-remote origin refs/heads/main`에서 반영 SHA를 확인했다. [GitHub 반영 커밋 `db30320`](https://github.com/MetaStudy999/codyssey-ai-team-tools-ai-git-assistant/commit/db303206cecaa7d1681bbe4fad913e25756de1a0)
 
 [최종 보고서](FINAL_REPORT.md) · [RTM](TRACEABILITY.md) · [실행 증빙](../evidence/manifest.json) · [제출 점검표](../submission/SUBMISSION_CHECKLIST.md)
+
+## P13 AI 사전평가 보완
+
+2026-11-30 18:34:58 KST에 받은 AI 사전평가는 12/16 PASS(75%)였다. 로컬 `main`의 깨끗한 작업 트리에서 `git pull --ff-only origin main`으로 기준 `2de0a0e`가 최신임을 확인했다.
+
+| 담당 | 이번 보완에서 수행한 일 |
+|---|---|
+| M00 · A08/A09/A11/A13 논리 역할 | 범위 통제, README의 16개 대응 항목과 코드 대조, 생성 온도 교재 검토, 기존 시험 근거 연결, RTM·보고서·제출본 통합 |
+| A02/A03/A04/A05/A06 · 설계 담당 하위 에이전트 | Git 수집·HTTP 경계, CLI 옵션, 샘플링, 프롬프트·후처리의 선택 근거를 설계 문서에 반영 |
+| A09/A11 · 자료 담당 하위 에이전트 | 기존 교재·예상 질문과 해당 슬라이드·발표자 노트·대본의 설명 보완 |
+| A12 · 독립 하위 에이전트 | 보완 작성과 분리된 검토로 소스 일치, 기존 증거 범위, 자료 수량과 제출본 무결성을 대조 |
+
+재평가용 근거는 README, 상세 설계, 해당 학습·발표 자료와 RTM에 연결했다. [P13 결과](FINAL_REPORT.md#p13-ai-사전평가-보완) · [독립 검토](../ai-team/INDEPENDENT_REVIEW.md)

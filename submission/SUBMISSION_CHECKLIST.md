@@ -6,9 +6,10 @@
 |---|---|
 | 소스, README, Python 명령 재현 | 확인 · [README](../README.md) · [A12 기술 검토](../ai-team/INDEPENDENT_REVIEW.md) |
 | 내부 시험과 보너스 근거 | 확인 · [시험 보고서](../docs/TEST_REPORT.md) |
-| 학습 100장, 발표 20장, 노트 120개 | 파일 구조 확인 · [PPTX 로그](../evidence/logs/p12-pptx.txt) |
+| 학습 100장, 발표 20장, 노트 120개 | P13 보완본의 파일 구조와 학습·15분 대본 대조 · [A12 검토](../ai-team/INDEPENDENT_REVIEW.md) |
 | 질문·정답 170쌍, 18개 실습 | 자료 확인 · [평가 문제집](../assessment/QUESTION_BANK_170.md) · [실습서](../learning/LAB_GUIDE.md) |
-| 소스 커밋과 공개 원격 일치 | GitHub `main` 반영 확인. [GitHub 반영 커밋 `db30320`](https://github.com/MetaStudy999/codyssey-ai-team-tools-ai-git-assistant/commit/db303206cecaa7d1681bbe4fad913e25756de1a0) |
+| 원래 소스의 공개 반영 | GitHub `main` 반영 이력 확인. [GitHub 반영 커밋 `db30320`](https://github.com/MetaStudy999/codyssey-ai-team-tools-ai-git-assistant/commit/db303206cecaa7d1681bbe4fad913e25756de1a0) |
+| P13 AI 사전평가 보완본 | `p13-preassessment-2026-11-30`. ZIP의 각 파일과 SHA-256을 증빙 명세로 확인한다. 기초 시험 및 P12 검증 로그는 당시 결과이며, 보완 전 ZIP과 명세는 기준 커밋 `2de0a0e`에서 확인할 수 있다. [증빙 명세](../evidence/manifest.json) |
 | 학습자 실제 API 실행·발표자 보기 | 키·실행 승인 및 사용자 환경 확인 대기 |
 | 실제 평가 요청과 채점 | 제출 승인과 평가자 기록 대기 |
 
