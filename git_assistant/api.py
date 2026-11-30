@@ -6,7 +6,7 @@ from urllib.error import HTTPError, URLError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
 # API 주소와 기본 모델을 한곳에서 관리합니다. 시간 제한은 초, 응답 크기 제한은 바이트 단위입니다.
-DEFAULT_MODEL = "gpt-5.4-mini"
+DEFAULT_MODEL = "gpt-5.4"
 API_URL = "https://api.openai.com/v1/chat/completions"
 TIMEOUT_SECONDS = 30
 MAX_RESPONSE_BYTES = 1024 * 1024

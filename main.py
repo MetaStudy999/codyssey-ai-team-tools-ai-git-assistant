@@ -20,6 +20,7 @@ def _temperature(value: str) -> float:
     if not 0 <= number <= 2:
         raise argparse.ArgumentTypeError("temperature는 0~2 범위여야 합니다.")
     return number
+#test@naver.com
 
 
 def _positive(value: str) -> int:
