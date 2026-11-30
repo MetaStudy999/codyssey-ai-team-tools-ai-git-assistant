@@ -1,0 +1,5 @@
+B03 | real local Git, synthetic data, zero HTTP calls
+safe_mode=False | paths=12 | patch_sections=13 | diff_lines=403 | diff_characters=7418 | limited=False
+active_key_visible=False | sample_visibility={'assignment': True, 'email': True, 'provider': True}
+safe_mode=True | paths=10 | patch_sections=7 | diff_lines=200 | diff_characters=3643 | limited=True
+active_key_visible=False | sample_visibility={'assignment': False, 'email': False, 'provider': False}

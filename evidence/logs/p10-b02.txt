@@ -1,0 +1,60 @@
+P10 B02 | 동일 합성 Git 변경 전후 비교 | Python CLI + Mock draft
+참고 커밋: 24f3236 docs(b3-2): / a8d0435 docs(B3-2):
+팀 규약: 소문자 범위와 feat/fix/docs 접두사. 실제 모델 호출 0회.
+
+=== commit | 종료 코드 OFF=0 ON=0 ===
+동일 user 컨텍스트 SHA-256: 40b2d8b64a701009924f352dae91c8487e5d56ae4b3c8e2c35e28d3d0c25a3a3
+[OFF stdout]
+--- Commit Message ---
+상태 안내 문구 갱신
+[ON stdout]
+--- Commit Message ---
+docs(b3-2): 상태 안내 문구 갱신
+[system 메시지 변경]
+--- option-off
++++ option-on
+@@ -3,0 +4 @@
++Start the title with one of 'feat(b3-2): ', 'fix(b3-2): ', or 'docs(b3-2): ', followed by a concise description. The prefix counts toward the title limit.
+
+=== pr | 종료 코드 OFF=0 ON=0 ===
+동일 user 컨텍스트 SHA-256: 40b2d8b64a701009924f352dae91c8487e5d56ae4b3c8e2c35e28d3d0c25a3a3
+[OFF stdout]
+--- PR Title ---
+상태 안내 문구 갱신
+
+--- PR Body ---
+## Why
+- 안내를 명확히 하기 위해
+
+## What
+- 상태 문구 수정
+
+## How to Test
+- 새 문구 확인
+[ON stdout]
+--- PR Title ---
+docs(b3-2): 상태 안내 문구 갱신
+
+--- PR Body ---
+## Why
+- 안내를 명확히 하기 위해
+
+## What
+- 상태 문구 수정
+
+## How to Test
+- 새 문구 확인
+[system 메시지 변경]
+--- option-off
++++ option-on
+@@ -3,0 +4 @@
++Start the title with one of 'feat(b3-2): ', 'fix(b3-2): ', or 'docs(b3-2): ', followed by a concise description. The prefix counts toward the title limit.
+
+=== 규약 미준수 Mock | 종료 코드 1 · stdout 비어 있음 ===
+[INFO] 변경 파일 1개 · AI API 요청 1회 시도
+[ERROR] 초안 제목이 지정한 팀 규약을 따르지 않습니다.
+
+=== P10 대상 회귀 시험 기록 | TEAM07/A06, 기존 실행에서 옮김 ===
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=tests python3 -m unittest -v test_convention test_assistant.AssistantTests.test_T01_cli_help_and_option_validation test_assistant.AssistantTests.test_T09_commit_title_matches_synthetic_change test_assistant.AssistantTests.test_T11_pr_title_and_body_match_synthetic_change test_assistant.AssistantTests.test_T20_mock_transport_e2e_leaves_local_and_remote_refs_unchanged
+종료 코드 0 · Ran 7 tests in 0.786s · OK
+B02 신규 3개와 T01/T09/T11/T20 모두 성공.

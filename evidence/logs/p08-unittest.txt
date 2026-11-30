@@ -1,0 +1,25 @@
+test_T01_cli_help_and_option_validation (test_assistant.AssistantTests.test_T01_cli_help_and_option_validation) ... ok
+test_T02_git_root_and_nonrepo (test_assistant.AssistantTests.test_T02_git_root_and_nonrepo) ... ok
+test_T03_status_paths_and_rename (test_assistant.AssistantTests.test_T03_status_paths_and_rename) ... ok
+test_T04_diff_separates_stage_and_omits_untracked_contents (test_assistant.AssistantTests.test_T04_diff_separates_stage_and_omits_untracked_contents) ... ok
+test_T05_clean_tree_does_not_request_api (test_assistant.AssistantTests.test_T05_clean_tree_does_not_request_api) ... ok
+test_T06_missing_key_fails_without_request (test_assistant.AssistantTests.test_T06_missing_key_fails_without_request) ... ok
+test_T07_auth_errors_do_not_print_sensitive_details (test_assistant.AssistantTests.test_T07_auth_errors_do_not_print_sensitive_details) ... ok
+test_T08_network_timeout_and_rate_limit (test_assistant.AssistantTests.test_T08_network_timeout_and_rate_limit) ... ok
+test_T09_commit_title_matches_synthetic_change (test_assistant.AssistantTests.test_T09_commit_title_matches_synthetic_change) ... ok
+test_T10_commit_title_boundaries (test_assistant.AssistantTests.test_T10_commit_title_boundaries) ... ok
+test_T11_pr_title_and_body_match_synthetic_change (test_assistant.AssistantTests.test_T11_pr_title_and_body_match_synthetic_change) ... ok
+test_T12_pr_title_boundary_and_single_line (test_assistant.AssistantTests.test_T12_pr_title_boundary_and_single_line) ... ok
+test_T13_pr_requires_ordered_unique_headings (test_assistant.AssistantTests.test_T13_pr_requires_ordered_unique_headings) ... ok
+test_T14_each_pr_section_requires_nonempty_bullet (test_assistant.AssistantTests.test_T14_each_pr_section_requires_nonempty_bullet) ... ok
+test_T15_temperature_request_field_exp01_through_exp03 (test_assistant.AssistantTests.test_T15_temperature_request_field_exp01_through_exp03) ... ok
+test_T16_max_tokens_request_field_exp04_through_exp06 (test_assistant.AssistantTests.test_T16_max_tokens_request_field_exp04_through_exp06) ... ok
+test_T17_default_override_and_unavailable_model_diagnostic (test_assistant.AssistantTests.test_T17_default_override_and_unavailable_model_diagnostic) ... ok
+test_T18_safe_mode_and_prompt_data_boundary (test_assistant.AssistantTests.test_T18_safe_mode_and_prompt_data_boundary) ... ok
+test_T19_one_attempt_logged_without_retry_on_failure (test_assistant.AssistantTests.test_T19_one_attempt_logged_without_retry_on_failure) ... ok
+test_T20_mock_transport_e2e_leaves_local_and_remote_refs_unchanged (test_assistant.AssistantTests.test_T20_mock_transport_e2e_leaves_local_and_remote_refs_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 1.467s
+
+OK

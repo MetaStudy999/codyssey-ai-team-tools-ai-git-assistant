@@ -1,0 +1,319 @@
+{
+  "mission": "B3-2",
+  "source_basis": "d3bf5e5",
+  "source_state": "local working tree",
+  "test_scope": "local Git and HTTP Mock",
+  "algorithm": "sha256",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 89,
+      "sha256": "ce933bdb92fb38b8d73d84a8d3b95658b90b15eee82f87e215f4350df30f2343"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 56,
+      "sha256": "a28a09a9bcc3aad98c8983756e5e356f2155aebb39d45792015c1731a3c4fc9c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 4531,
+      "sha256": "8da812b5452abd0af62545dcda9d4e62d20975fbcd2a8c08d4e63d8da258ed45"
+    },
+    {
+      "path": "ai-team/INDEPENDENT_REVIEW.md",
+      "bytes": 6345,
+      "sha256": "18134efed0061b3a367b6badf8235c1d0086caebab19de530893a76c617a37d5"
+    },
+    {
+      "path": "assessment/ANSWERS.md",
+      "bytes": 83676,
+      "sha256": "aa0cfafa31db6c693667e0c95d1510ee45bab582f6b5c6c534ed39df0f61ea2f"
+    },
+    {
+      "path": "assessment/EVALUATION_CHECKLIST.md",
+      "bytes": 2166,
+      "sha256": "597b31858bc767010fbc525cfb31953a3f00b09c557b09f5fa14feb58f977386"
+    },
+    {
+      "path": "assessment/MOCK_ASSESSMENT_01.md",
+      "bytes": 1363,
+      "sha256": "43afd6000d22ad52d36b4281765da76b8be0343c340698ef16da3995714acd67"
+    },
+    {
+      "path": "assessment/MOCK_ASSESSMENT_02.md",
+      "bytes": 2142,
+      "sha256": "3ebecada8a933b7634a57ff90be5c4ffaa09fcac3488c77386af83461c0a29d0"
+    },
+    {
+      "path": "assessment/MOCK_ASSESSMENT_03.md",
+      "bytes": 2141,
+      "sha256": "4bbc3f96322e97d234117536ef9d146b89a3885b652d4c19c440b6ee227b5b4e"
+    },
+    {
+      "path": "assessment/QUESTION_BANK_170.md",
+      "bytes": 68423,
+      "sha256": "25f2b8ae58e9d25864040157f3bb46811630639ac33922355856930ef3f458f1"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "bytes": 3616,
+      "sha256": "1b665f479bff5879a6f0b485154bcaf4ca32cfd2a8410b82827e717d03d3050f"
+    },
+    {
+      "path": "docs/EXPERIMENT.md",
+      "bytes": 2117,
+      "sha256": "79876ad6add86b6c82930a43826fa74883013dd986a0ae356e42ab7ffb5ee7ad"
+    },
+    {
+      "path": "docs/FINAL_REPORT.md",
+      "bytes": 7774,
+      "sha256": "69192c9a0383eef50e501975bfcf1b9efe53c25c14ee9c1d6704ddbc3430db44"
+    },
+    {
+      "path": "docs/MASTER_PLAN.md",
+      "bytes": 11503,
+      "sha256": "c01f07eb079c76c9fd8588084e355b64631baf53c2b826878688e90c8d72a4b8"
+    },
+    {
+      "path": "docs/PROGRESS.md",
+      "bytes": 6589,
+      "sha256": "323c82f3855bfc58ebd66994666973697e69f8623c1575d5604387f476f8cd24"
+    },
+    {
+      "path": "docs/SECURITY.md",
+      "bytes": 2662,
+      "sha256": "8f67539dcaa940ee61a52636ab0085f829a41ef4b2b79372bb474a28b7799d61"
+    },
+    {
+      "path": "docs/TEST_REPORT.md",
+      "bytes": 2185,
+      "sha256": "aabead716d17bc23ec710d304202d8a0a5b69c82abf6c0b188f0d3667ba48e36"
+    },
+    {
+      "path": "docs/TRACEABILITY.md",
+      "bytes": 10132,
+      "sha256": "5ddf5c0794521b64a22c78ae23d370a0edb829b6c16216639944b60c228ffa54"
+    },
+    {
+      "path": "docs/master-plan/PART_01_PLANNING.md",
+      "bytes": 2178,
+      "sha256": "eeba9721984859fad46f0fa9465d703cf4659db875fcac224abced1094a6db71"
+    },
+    {
+      "path": "docs/master-plan/PART_02_ARCHITECTURE.md",
+      "bytes": 1390,
+      "sha256": "eac2bf40b76f4d3a7e69abf08ec9dd8ddff0cf6b75a3597205d6438e80c4737c"
+    },
+    {
+      "path": "docs/master-plan/PART_03_DEVELOPMENT.md",
+      "bytes": 2642,
+      "sha256": "2bda164c9cc9765d7a66907a8fe09bac4cad347848a1dd50bb82d4d52590f866"
+    },
+    {
+      "path": "docs/master-plan/PART_04_SECURITY.md",
+      "bytes": 1429,
+      "sha256": "8b1425b371adcfc3d9f0d13dfbcf89f85d03006c86709cc23657e635e76ec7ed"
+    },
+    {
+      "path": "docs/master-plan/PART_05_TESTING.md",
+      "bytes": 2131,
+      "sha256": "7dfdf1f05a49cde1527c58b35ee23a598d936492fe97ed0a6f74bdb76fd0a9c6"
+    },
+    {
+      "path": "docs/master-plan/PART_06_DOCUMENTATION.md",
+      "bytes": 1524,
+      "sha256": "01d9c57db1ff36840997c0967ef52a4b1bb86289191330d0c2dfda20a855ccfd"
+    },
+    {
+      "path": "docs/master-plan/PART_07_BONUS.md",
+      "bytes": 2303,
+      "sha256": "f60e5043a1a12631ff759d245645f270b0d592637224a8c265499b135eb414e3"
+    },
+    {
+      "path": "docs/master-plan/PART_08_LEARNING.md",
+      "bytes": 2061,
+      "sha256": "bbe21f1bfba79d3000f324428fd3e4a04a1e9e04358a47b9e57f737b4097231f"
+    },
+    {
+      "path": "docs/master-plan/PART_09_PRESENTATION.md",
+      "bytes": 3152,
+      "sha256": "b31a5695108532c19aa1720e7cfc4cbd8409a0ba1db442b82692ec06577324bf"
+    },
+    {
+      "path": "docs/master-plan/PART_10_ASSESSMENT.md",
+      "bytes": 1812,
+      "sha256": "d251448cc4ea9a7ecfa0a9f192ce1bfe35842d43c89c486a6aa79eda1ad23eff"
+    },
+    {
+      "path": "docs/master-plan/PART_11_DELIVERABLES.md",
+      "bytes": 3045,
+      "sha256": "ce9b2b53376851bb056ace5e1cf64d51440360acffbbe28c833d838a2971f0fe"
+    },
+    {
+      "path": "docs/master-plan/PART_12_MANAGEMENT.md",
+      "bytes": 11346,
+      "sha256": "04c478e0d7da4c49fe802f405a712f11a8378a712c07c7594905b5c24c8b7378"
+    },
+    {
+      "path": "docs/master-plan/PART_13_FINAL_REVIEW.md",
+      "bytes": 1498,
+      "sha256": "664b5058c43c9114fe2a39e95dd99b27a53f1647f095fc5d128d4e6ae10eadb9"
+    },
+    {
+      "path": "evidence/logs/p08-t18-targeted.txt",
+      "bytes": 224,
+      "sha256": "df27d48999385b9ba5345ea454a7939fd191ebbdeeab497d75297b17ad45c2e4"
+    },
+    {
+      "path": "evidence/logs/p08-unittest.txt",
+      "bytes": 2755,
+      "sha256": "9c2afb75f89ab9ac4baddbc02e29d1360f0d2bf35673ad430d49af45679daca3"
+    },
+    {
+      "path": "evidence/logs/p10-b02.txt",
+      "bytes": 2254,
+      "sha256": "f34b535bf6498a8483f9e3f9231a901cd35a005fb28f6153c9d266c8c2447547"
+    },
+    {
+      "path": "evidence/logs/p10-b03.txt",
+      "bytes": 458,
+      "sha256": "370d6dc61f9206512276f5e330232dbb4e4f84a3ced6e26df65cbf96112e596c"
+    },
+    {
+      "path": "evidence/logs/p12-pptx.txt",
+      "bytes": 491,
+      "sha256": "c451c1cfafff9e6ff25123e007be178fb33c0fbf28ca40ebe422268ebb44373e"
+    },
+    {
+      "path": "git_assistant/api.py",
+      "bytes": 4227,
+      "sha256": "c87381fa24335f3b667c154a35a11fd206bfd76178cd9f5e44809b97174658ff"
+    },
+    {
+      "path": "git_assistant/git_context.py",
+      "bytes": 3278,
+      "sha256": "9e1b850acd18149d9b3421650a683b9ae5669446c3484a39c3405432916a4f46"
+    },
+    {
+      "path": "git_assistant/output.py",
+      "bytes": 2652,
+      "sha256": "e698c27f9009fcce79930fe99330da2774adce82751faad41811992554b53376"
+    },
+    {
+      "path": "git_assistant/prompts.py",
+      "bytes": 1894,
+      "sha256": "68d72856c24c035e9f86daf6760e15af94078bcdc3922cab6e4fcab4a8d06017"
+    },
+    {
+      "path": "git_assistant/security.py",
+      "bytes": 4063,
+      "sha256": "c9d1c3e19ef424dc6e6c26a04021bf80c291023b9131df2799577f7f777bcf2d"
+    },
+    {
+      "path": "learning/LAB_GUIDE.md",
+      "bytes": 18857,
+      "sha256": "9ab8c64aaae54c18cfa1e76265c1768328ac73427fff70b2db17cc8cd01e1488"
+    },
+    {
+      "path": "learning/LEARNING_CHECKLIST.md",
+      "bytes": 2059,
+      "sha256": "5fa4318d68276fc09c88be5d1ab6dfcae22f332226a1035fd2fd90e2835b169d"
+    },
+    {
+      "path": "learning/SOURCE_CODE_GUIDE.md",
+      "bytes": 7268,
+      "sha256": "df8c73b3acc02e8a2f8e18b6a37284513339ded4de85dbacf9a22889a0a437c7"
+    },
+    {
+      "path": "learning/TERMINOLOGY.md",
+      "bytes": 5158,
+      "sha256": "84fed2e81f3b9fea5a08ceb9d85d8d69c893ebb24820012eab0b07c44ab55bb8"
+    },
+    {
+      "path": "learning/THEORY_BOOK.md",
+      "bytes": 10301,
+      "sha256": "316ea90b5e23a74881a454965349a0a1dcc8d29fb97cc154f41a693a9a5bf733"
+    },
+    {
+      "path": "main.py",
+      "bytes": 3740,
+      "sha256": "5da937f987f04fa85dc7f0499fd6e57d365bfd9f64147ff2bda3453d22b73112"
+    },
+    {
+      "path": "presentation/B3-2_DEMO_SCRIPT.md",
+      "bytes": 1365,
+      "sha256": "5eab245aec7a4397ae04fd5fd5969c2c4d5e405c8eaebabac49262a32a3a1044"
+    },
+    {
+      "path": "presentation/B3-2_EVALUATION_20.pptx",
+      "bytes": 100570,
+      "sha256": "d014b639412e0d8aed3a43563f2800858fc22b0d27e154c5785563d288a7eea7"
+    },
+    {
+      "path": "presentation/B3-2_EXPECTED_QA.md",
+      "bytes": 3679,
+      "sha256": "05389c4701ae562bb9f0582462155445578cdf88f882ae7d95db53f03d51d789"
+    },
+    {
+      "path": "presentation/B3-2_LEARNING_100.pptx",
+      "bytes": 410992,
+      "sha256": "af41ece2cc956a021d2b34346ae4b87adb16ac3aa5009fbfb31fb885a5baa8c2"
+    },
+    {
+      "path": "presentation/B3-2_LEARNING_SCRIPT.md",
+      "bytes": 74102,
+      "sha256": "d1bf1f68b8e7e27b5593d35a9194866019b6fb60370a1cb13e903c3fc1e8aff3"
+    },
+    {
+      "path": "presentation/B3-2_PRESENTATION_05MIN.md",
+      "bytes": 2189,
+      "sha256": "7bee6dba822efbdbed86ea230152935195f4c7da4755ed85692786398685c400"
+    },
+    {
+      "path": "presentation/B3-2_PRESENTATION_10MIN.md",
+      "bytes": 3250,
+      "sha256": "9898d6e7a12b64b056aaeaa70bd30576b1ab585de7fb342b6fa7fc7cce666b74"
+    },
+    {
+      "path": "presentation/B3-2_PRESENTATION_15MIN.md",
+      "bytes": 14277,
+      "sha256": "fa779f5592d7f940c69153a24a7334ed3151a739542a82053e6851db84f19a53"
+    },
+    {
+      "path": "presentation/B3-2_PRESENTATION_30MIN.md",
+      "bytes": 5207,
+      "sha256": "f9f640363e94b1b04af6645422b800516e4d2af0718a5eb0707fd5ef2bb09c43"
+    },
+    {
+      "path": "presentation/SLIDE_EVALUATION_MATRIX.md",
+      "bytes": 1312,
+      "sha256": "cfa9ca7d822d7c872a5a57aef106182a8f361ca9c16413a79dbea598ce725fe8"
+    },
+    {
+      "path": "presentation/visuals/B3-2_SLIDE_PREVIEW.png",
+      "bytes": 341096,
+      "sha256": "8857b8b470c6c476e38a0f7b078650d1b0373d841778bcd47c0e07975c88612b"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 67,
+      "sha256": "de024567e2b27994e9b6298570ed06587a6a2f313dfb37b5580fa9e7e6e6a5dd"
+    },
+    {
+      "path": "submission/SUBMISSION_CHECKLIST.md",
+      "bytes": 1464,
+      "sha256": "89873257bac4b13512e7bc67ed8ac8eddccda93f7382e153d19bcef6f36e8506"
+    },
+    {
+      "path": "tests/test_assistant.py",
+      "bytes": 17611,
+      "sha256": "58aa457710799c5d3e121c9c86029eabb2c081d2962f2da1b99b165565364555"
+    },
+    {
+      "path": "tests/test_convention.py",
+      "bytes": 3801,
+      "sha256": "d78ecca26cbb10bdb105a9a0f18370880aca9b5e6bda6166f1c317ae5cb1cc29"
+    }
+  ]
+}

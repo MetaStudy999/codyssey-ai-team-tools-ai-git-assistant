@@ -1,0 +1,6 @@
+presentation/B3-2_LEARNING_100.pptx | 100 slides · 100 unique notes · 16:9 · TEAM09 artifact unchanged
+sha256 af41ece2cc956a021d2b34346ae4b87adb16ac3aa5009fbfb31fb885a5baa8c2
+presentation/B3-2_EVALUATION_20.pptx | 20 slides · 20 unique notes · 16:9 · shape bounds · 900 sec · script match
+sha256 d014b639412e0d8aed3a43563f2800858fc22b0d27e154c5785563d288a7eea7
+PowerPoint presenter view: not executed
+Slide 14: scoped label/command polish, only slide14.xml changed. Notes unchanged.

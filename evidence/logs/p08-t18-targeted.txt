@@ -1,0 +1,6 @@
+test_T18_safe_mode_and_prompt_data_boundary (test_assistant.AssistantTests.test_T18_safe_mode_and_prompt_data_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.061s
+
+OK
